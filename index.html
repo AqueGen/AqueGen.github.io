@@ -7,124 +7,192 @@
 <title>Artem Frolov - Senior .NET Full-Stack Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
 </head>
 <body>
-<main class="main">
-<header class="head">
+<main>
+<header>
+<div>
 <h1>Artem Frolov</h1>
 <p class="title">Senior .NET Full-Stack Engineer</p>
 <ul class="contacts"><li>Ukraine, remote</li><li><a href="https://linkedin.com/in/artfrolov">linkedin.com/in/artfrolov</a></li><li><a href="https://github.com/AqueGen">github.com/AqueGen</a></li></ul>
+</div>
+<div class="summary">
+<p class="lead">Full-stack engineer who has built software since 2014, mostly with C# and .NET.</p>
+<p>For the last five years I have worked on integrations for a US platform for auto repair shops, and I handle the technical lead duties for that area. My strongest areas are connecting external systems, data sync and data migrations. I am also going deeper into AI developer tooling: I build agents, skills and safety hooks for Claude Code and maintain an open source plugin.</p>
+</div>
 </header>
-<section class="section">
-<h2>Summary</h2>
-<p>Full-stack engineer who has built software since 2014, mostly with C# and .NET. For the last five years I have worked on integrations for a US platform for auto repair shops, and I handle the technical lead duties for that area. My strongest areas are connecting external systems, data sync and data migrations. I am also going deeper into AI developer tooling: I build agents, skills and safety hooks for Claude Code and maintain an open source plugin.</p>
+
+<section aria-labelledby="skills">
+<div class="heading"><h2 id="skills">Skills</h2><p class="hint">Select a technology to see where I used it.</p></div>
+<div class="groups">
+<div class="group"><h3>Backend</h3><ul><li><button type="button" class="chip" data-key="C#" aria-pressed="false">C#</button></li><li><button type="button" class="chip" data-key=".NET" aria-pressed="false">.NET</button></li><li><button type="button" class="chip" data-key="ASP.NET Core" aria-pressed="false">ASP.NET Core</button></li><li><button type="button" class="chip" data-key="Web API" aria-pressed="false">Web API</button></li><li><button type="button" class="chip" data-key="Entity Framework" aria-pressed="false">Entity Framework</button></li><li><button type="button" class="chip" data-key="TypeScript" aria-pressed="false">TypeScript</button></li><li class="plain">Node.js</li></ul></div>
+<div class="group"><h3>Frontend</h3><ul><li><button type="button" class="chip" data-key="React" aria-pressed="false">React</button></li><li><button type="button" class="chip" data-key="TypeScript" aria-pressed="false">TypeScript</button></li><li><button type="button" class="chip" data-key="JavaScript" aria-pressed="false">JavaScript</button></li><li><button type="button" class="chip" data-key="AngularJS" aria-pressed="false">AngularJS</button></li><li class="plain">Angular</li><li class="plain">HTML</li><li class="plain">CSS</li></ul></div>
+<div class="group"><h3>Data</h3><ul><li><button type="button" class="chip" data-key="MS SQL" aria-pressed="false">MS SQL</button></li><li><button type="button" class="chip" data-key="PostgreSQL" aria-pressed="false">PostgreSQL</button></li><li><button type="button" class="chip" data-key="MongoDB" aria-pressed="false">MongoDB</button></li><li class="plain">SingleStore</li><li class="plain">EventStoreDB</li><li class="plain">Redis</li></ul></div>
+<div class="group"><h3>Messaging and cloud</h3><ul><li><button type="button" class="chip" data-key="RabbitMQ" aria-pressed="false">RabbitMQ</button></li><li><button type="button" class="chip" data-key="AWS" aria-pressed="false">AWS (S3, SQS)</button></li><li><button type="button" class="chip" data-key="Azure" aria-pressed="false">Azure (Functions, Blob Storage)</button></li></ul></div>
+<div class="group"><h3>Infrastructure</h3><ul><li><button type="button" class="chip" data-key="Docker" aria-pressed="false">Docker</button></li><li><button type="button" class="chip" data-key="Kubernetes" aria-pressed="false">Kubernetes</button></li><li class="plain">Helm</li><li class="plain">Terraform</li></ul></div>
+<div class="group"><h3>Other languages</h3><ul><li><button type="button" class="chip" data-key="Rust" aria-pressed="false">Rust</button></li><li><button type="button" class="chip" data-key="Lua" aria-pressed="false">Lua</button></li><li><button type="button" class="chip" data-key="Python" aria-pressed="false">Python</button></li><li><button type="button" class="chip" data-key="Java" aria-pressed="false">Java</button></li><li><button type="button" class="chip" data-key="PL/pgSQL" aria-pressed="false">PL/pgSQL</button></li><li class="plain">PowerShell</li></ul></div>
+<div class="group"><h3>Practices</h3><ul><li class="plain">System integrations</li><li class="plain">event sourcing</li><li class="plain">data migrations</li><li class="plain">unit testing</li></ul></div>
+<div class="group"><h3>AI tooling</h3><ul><li class="plain">Claude Code plugins</li><li class="plain">subagents</li><li class="plain">skills</li><li class="plain">hooks</li><li class="plain">model evaluation</li></ul></div>
+</div>
 </section>
-<section class="section">
-<h2>Skills</h2>
-<dl class="skills">
-<div><dt>Backend</dt><dd>C#, .NET, ASP.NET Core, Web API, Entity Framework, Node.js, TypeScript</dd></div>
-<div><dt>Frontend</dt><dd>React, TypeScript, JavaScript, Angular, AngularJS, HTML, CSS</dd></div>
-<div><dt>Data</dt><dd>MS SQL, PostgreSQL, MongoDB, SingleStore, EventStoreDB, Redis</dd></div>
-<div><dt>Messaging and cloud</dt><dd>RabbitMQ, AWS (S3, SQS), Azure (Functions, Blob Storage)</dd></div>
-<div><dt>Infrastructure</dt><dd>Docker, Kubernetes, Helm, Terraform</dd></div>
-<div><dt>Other languages</dt><dd>Rust, Lua, Python, Java, PL/pgSQL, PowerShell</dd></div>
-<div><dt>Practices</dt><dd>System integrations, event sourcing, data migrations, unit testing</dd></div>
-<div><dt>AI tooling</dt><dd>Claude Code plugins, subagents, skills, hooks, model evaluation</dd></div>
-</dl>
-</section>
-<section class="section">
-<h2>Experience</h2>
-<div class="jobs">
-<article>
-<h3>Senior Software Engineer, Steer</h3>
-<p class="meta">Dec 2021 - Present, Remote</p>
+
+<section aria-labelledby="experience">
+<div class="heading"><h2 id="experience">Experience</h2><button type="button" class="toggle" id="toggle">Open all</button></div>
+<div class="axis" aria-hidden="true"><div><span>2013</span><span>2015</span><span>2017</span><span>2019</span><span>2021</span><span>2023</span><span>2025</span></div></div>
+<details class="job" data-item="job" open>
+<summary>
+<span class="who"><h3>Steer</h3><span class="role">Senior Software Engineer</span></span>
+<span class="dates">Dec 2021 - Present</span>
+<span class="track" aria-hidden="true"><span class="bar" style="left:63.69%;width:36.31%"></span></span>
+<svg class="chevron" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.75"/></svg>
+</summary>
+<div class="body">
+<p class="place">Remote</p>
 <p>Customer communication and marketing platform for auto repair shops. I work on integrations with shop management systems.</p>
 <ul><li>Build and support integrations with cloud APIs, file feeds and on-premise systems</li><li>Work on data sync, data migrations and record matching</li><li>Build admin dashboards in React and .NET</li><li>Handle technical lead duties for integrations and mentor a middle developer</li><li>Interviewed team lead candidates in English</li></ul>
-<p class="meta">C#, .NET, ASP.NET Core, TypeScript, React, MongoDB, RabbitMQ, AWS, Azure, Docker, Kubernetes</p>
-</article>
-<article>
-<h3>Software Engineer, softinventor</h3>
-<p class="meta">Nov 2016 - Oct 2021, Sumy, Ukraine, and remote</p>
+<ul class="tech" aria-label="Technologies"><li data-keys="C#">C#</li><li data-keys=".NET">.NET</li><li data-keys=".NET|ASP.NET Core">ASP.NET Core</li><li data-keys="TypeScript">TypeScript</li><li data-keys="React">React</li><li data-keys="MongoDB">MongoDB</li><li data-keys="RabbitMQ">RabbitMQ</li><li data-keys="AWS">AWS</li><li data-keys="Azure">Azure</li><li data-keys="Docker">Docker</li><li data-keys="Kubernetes">Kubernetes</li></ul>
+</div>
+</details>
+<details class="job" data-item="job">
+<summary>
+<span class="who"><h3>softinventor</h3><span class="role">Software Engineer</span></span>
+<span class="dates">Nov 2016 - Oct 2021</span>
+<span class="track" aria-hidden="true"><span class="bar" style="left:27.38%;width:35.71%"></span></span>
+<svg class="chevron" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.75"/></svg>
+</summary>
+<div class="body">
+<p class="place">Sumy, Ukraine, and remote</p>
 <p>Business travel system for companies in Denmark and nearby countries. It plans a whole trip and books flights, trains, rental cars and hotels for it.</p>
 <ul><li>Built integrations with external flight, rail and car rental providers, on the backend and the frontend.</li><li>Worked on trip planning, which combines cars, flights and hotels into one route there and back.</li><li>Moved the user interface from ASP.NET MVC to AngularJS and refactored legacy code.</li></ul>
-<p class="meta">C#, ASP.NET MVC, Web API, Entity Framework, AngularJS, MS SQL</p>
-</article>
-<article>
-<h3>Software Developer, Kapitalist</h3>
-<p class="meta">May 2016 - Oct 2016, Sumy, Ukraine</p>
-<ul><li>Worked on a platform for Prozorro, the public procurement system of Ukraine: auctions, billing.</li></ul>
-<p class="meta">C#, ASP.NET MVC 5, Entity Framework 6, MS SQL, JavaScript, jQuery</p>
-</article>
-<article>
-<h3>Software Developer, BASSoftware</h3>
-<p class="meta">Jul 2015 - May 2016, Sumy, Ukraine</p>
-<ul><li>Built billing software for water, gas and electricity: accounts, supplier data, printed bills.</li></ul>
-<p class="meta">C#, WCF, ADO.NET, PostgreSQL, PL/pgSQL, MS SQL, T-SQL</p>
-</article>
-<article>
-<h3>Software Developer, Inflection / Intsurfing</h3>
-<p class="meta">Aug 2014 - Mar 2015, Sumy, Ukraine</p>
-<ul><li>Built data pipelines that standardised and verified a few billion records from open sources and loaded them into MS SQL and Apache Solr for search.</li><li>Set up and tuned the Hadoop processing servers together with one other engineer.</li></ul>
-<p class="meta">Java, Hadoop, Pig, Sqoop, Apache Solr, C#, MS SQL</p>
-</article>
-<article>
-<h3>QA and Test Automation Engineer, NetCracker</h3>
-<p class="meta">Sep 2013 - Aug 2014, Sumy, Ukraine</p>
-<ul><li>Wrote automated web interface tests that compared data in the browser with data in the database. Also did manual testing and test documentation.</li></ul>
-<p class="meta">Java, Selenium WebDriver, Maven, Oracle, SQL</p>
-</article>
+<ul class="tech" aria-label="Technologies"><li data-keys="C#">C#</li><li data-keys=".NET">ASP.NET MVC</li><li data-keys="Web API">Web API</li><li data-keys="Entity Framework">Entity Framework</li><li data-keys="AngularJS">AngularJS</li><li data-keys="MS SQL">MS SQL</li></ul>
 </div>
+</details>
+<details class="job" data-item="job">
+<summary>
+<span class="who"><h3>Kapitalist</h3><span class="role">Software Developer</span></span>
+<span class="dates">May 2016 - Oct 2016</span>
+<span class="track" aria-hidden="true"><span class="bar" style="left:23.81%;width:3.57%"></span></span>
+<svg class="chevron" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.75"/></svg>
+</summary>
+<div class="body">
+<p class="place">Sumy, Ukraine</p>
+<ul><li>Worked on a platform for Prozorro, the public procurement system of Ukraine: auctions, billing.</li></ul>
+<ul class="tech" aria-label="Technologies"><li data-keys="C#">C#</li><li data-keys=".NET">ASP.NET MVC 5</li><li data-keys="Entity Framework">Entity Framework 6</li><li data-keys="MS SQL">MS SQL</li><li data-keys="JavaScript">JavaScript</li><li>jQuery</li></ul>
+</div>
+</details>
+<details class="job" data-item="job">
+<summary>
+<span class="who"><h3>BASSoftware</h3><span class="role">Software Developer</span></span>
+<span class="dates">Jul 2015 - May 2016</span>
+<span class="track" aria-hidden="true"><span class="bar" style="left:17.86%;width:6.55%"></span></span>
+<svg class="chevron" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.75"/></svg>
+</summary>
+<div class="body">
+<p class="place">Sumy, Ukraine</p>
+<ul><li>Built billing software for water, gas and electricity: accounts, supplier data, printed bills.</li></ul>
+<ul class="tech" aria-label="Technologies"><li data-keys="C#">C#</li><li>WCF</li><li data-keys=".NET">ADO.NET</li><li data-keys="PostgreSQL">PostgreSQL</li><li data-keys="PL/pgSQL">PL/pgSQL</li><li data-keys="MS SQL">MS SQL</li><li>T-SQL</li></ul>
+</div>
+</details>
+<details class="job" data-item="job">
+<summary>
+<span class="who"><h3>Inflection / Intsurfing</h3><span class="role">Software Developer</span></span>
+<span class="dates">Aug 2014 - Mar 2015</span>
+<span class="track" aria-hidden="true"><span class="bar" style="left:11.31%;width:4.76%"></span></span>
+<svg class="chevron" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.75"/></svg>
+</summary>
+<div class="body">
+<p class="place">Sumy, Ukraine</p>
+<ul><li>Built data pipelines that standardised and verified a few billion records from open sources and loaded them into MS SQL and Apache Solr for search.</li><li>Set up and tuned the Hadoop processing servers together with one other engineer.</li></ul>
+<ul class="tech" aria-label="Technologies"><li data-keys="Java">Java</li><li>Hadoop</li><li>Pig</li><li>Sqoop</li><li>Apache Solr</li><li data-keys="C#">C#</li><li data-keys="MS SQL">MS SQL</li></ul>
+</div>
+</details>
+<details class="job" data-item="job">
+<summary>
+<span class="who"><h3>NetCracker</h3><span class="role">QA and Test Automation Engineer</span></span>
+<span class="dates">Sep 2013 - Aug 2014</span>
+<span class="track" aria-hidden="true"><span class="bar" style="left:4.76%;width:7.14%"></span></span>
+<svg class="chevron" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.75"/></svg>
+</summary>
+<div class="body">
+<p class="place">Sumy, Ukraine</p>
+<ul><li>Wrote automated web interface tests that compared data in the browser with data in the database. Also did manual testing and test documentation.</li></ul>
+<ul class="tech" aria-label="Technologies"><li data-keys="Java">Java</li><li>Selenium WebDriver</li><li>Maven</li><li>Oracle</li><li>SQL</li></ul>
+</div>
+</details>
 </section>
-<section class="section">
-<h2>Personal projects</h2>
+
+<section aria-labelledby="projects">
+<div class="heading"><h2 id="projects">Personal projects</h2></div>
 <div class="projects">
-<article>
-<h3><a href="https://github.com/AqueGen/model-routing">model-routing</a></h3>
-<p>Open source Claude Code plugin that runs each AI subagent on the cheapest model its role needs. I test cost and quality with my own benchmarks.</p>
-<p class="meta">JavaScript</p>
-</article>
-<article>
+<article data-item="project">
 <h3>SumyAlert</h3>
-<p>Additional air threat warning for the city of Sumy. A Windows app and a web app with a live map. Both warn with a siren, voice and push notifications.</p>
-<p class="meta">Python, JavaScript</p>
+<p>Additional air threat warning for the city of Sumy, Ukraine. It reads public threat reports, picks out the ones that concern the city and warns with a siren, a voice message and push notifications. It works next to the official alerts and does not replace them. It has a Windows tray app and a web app with a live map, both connected to my own server.</p>
+<ul class="tech" aria-label="Technologies"><li data-keys="Python">Python</li><li data-keys="JavaScript">JavaScript</li><li>SQLite</li><li>Linux</li></ul>
 </article>
-<article>
+<article data-item="project">
+<h3>Vectis</h3>
+<p>Cloud point-of-sale and CRM system for restaurants and shops: product catalogue, orders, payments, tax accounting and fiscal receipts. It has a web back office, a point-of-sale app and a Windows tray app that connects printers and payment terminals. I build it together with one other developer.</p>
+<ul class="tech" aria-label="Technologies"><li data-keys="C#">C#</li><li data-keys=".NET">.NET</li><li data-keys="React">React</li><li data-keys="TypeScript">TypeScript</li><li data-keys="PostgreSQL">PostgreSQL</li></ul>
+</article>
+<article data-item="project">
+<h3>model-routing</h3>
+<p>Open source Claude Code plugin that runs each AI subagent on the cheapest model its role needs. I test cost and quality with my own benchmarks. 65 releases since July 2026.</p>
+<ul class="links"><li><a href="https://github.com/AqueGen/model-routing" aria-label="model-routing on GitHub">GitHub</a></li></ul>
+<ul class="tech" aria-label="Technologies"><li data-keys="JavaScript">JavaScript</li></ul>
+</article>
+<article data-item="project">
+<h3>BeadForge, working title</h3>
+<p>Web editor for bead, crochet, knitting and cross-stitch patterns, with a 3D view and PDF export. The interface is in Ukrainian and English.</p>
+<ul class="tech" aria-label="Technologies"><li data-keys="TypeScript">TypeScript</li><li data-keys="React">React</li><li>Next.js</li><li data-keys="PostgreSQL">PostgreSQL</li><li>three.js</li></ul>
+</article>
+<article data-item="project">
+<h3>AI agent control panel</h3>
+<p>My own local web panel where I see what waits for me, start AI agent tasks and follow their runs and schedules.</p>
+<ul class="tech" aria-label="Technologies"><li data-keys="TypeScript">TypeScript</li><li data-keys="React">React</li><li>Bun</li></ul>
+</article>
+<article data-item="project">
 <h3>World of Warcraft addons</h3>
 <p>Six addons on CurseForge with more than 22,000 downloads in total. The most popular one, CastAhead, predicts enemy abilities and tells the player how to react.</p>
-<p class="meta">Lua, Python</p>
+<ul class="links"><li><a href="https://www.curseforge.com/wow/addons/castahead">CastAhead</a></li><li><a href="https://www.curseforge.com/wow/addons/littlethings">LittleThings</a></li><li><a href="https://www.curseforge.com/wow/addons/autosay">AutoSay</a></li><li><a href="https://www.curseforge.com/wow/addons/squadcd">SquadCD</a></li><li><a href="https://www.curseforge.com/wow/addons/dbm-ukrainian-voice-pack">DBM Ukrainian Voice Pack</a></li><li><a href="https://www.curseforge.com/wow/addons/cooldown-manager-profiles">Cooldown Manager Profiles</a></li></ul>
+<ul class="tech" aria-label="Technologies"><li data-keys="Lua">Lua</li><li data-keys="Python">Python</li></ul>
 </article>
-<article>
+<article data-item="project">
 <h3>PartySignal and WowChatTranslator</h3>
-<p>Windows overlays for party cooldowns and chat translation.</p>
-<p class="meta">C#, .NET, WPF</p>
+<p>Windows overlay apps with automatic updates. One shows party cooldowns, the other reads game chat with OCR and translates it.</p>
+<ul class="links"><li><a href="https://github.com/AqueGen/PartySignal-releases">PartySignal</a></li><li><a href="https://github.com/AqueGen/WowChatTranslator-releases">WowChatTranslator</a></li></ul>
+<ul class="tech" aria-label="Technologies"><li data-keys="C#">C#</li><li data-keys=".NET">.NET</li><li>WPF</li></ul>
 </article>
-<article>
-<h3><a href="https://github.com/AqueGen/Corvid">Corvid</a></h3>
-<p>Library that passes small encrypted messages out of the game as a 2D code.</p>
-<p class="meta">Lua, C#</p>
+<article data-item="project">
+<h3>Corvid</h3>
+<p>Library that passes small encrypted messages out of the game as a 2D code, with a .NET reader.</p>
+<ul class="links"><li><a href="https://github.com/AqueGen/Corvid" aria-label="Corvid on GitHub">GitHub</a></li></ul>
+<ul class="tech" aria-label="Technologies"><li data-keys="Lua">Lua</li><li data-keys="C#">C#</li><li data-keys=".NET">.NET</li></ul>
 </article>
-<article>
-<h3><a href="https://github.com/AqueGen/Brimoria">Brimoria</a></h3>
-<p>Tray app that shows AI coding tool limits and switches accounts.</p>
-<p class="meta">Rust, Tauri, TypeScript</p>
-</article>
-<article>
-<h3>Private web apps</h3>
-<p>Free-time projects to try new tools and architecture.</p>
-<p class="meta">.NET, React, PostgreSQL</p>
+<article data-item="project">
+<h3>Brimoria</h3>
+<p>Tray app that shows usage limits of AI coding tool accounts and switches between them.</p>
+<ul class="links"><li><a href="https://github.com/AqueGen/Brimoria" aria-label="Brimoria on GitHub">GitHub</a></li></ul>
+<ul class="tech" aria-label="Technologies"><li data-keys="Rust">Rust</li><li>Tauri</li><li data-keys="TypeScript">TypeScript</li></ul>
 </article>
 </div>
 </section>
-<section class="section">
-<h2>Education</h2>
-<div><h3>Sumy State University</h3><ul><li>Specialist degree, Computer Science, 2014</li><li>Bachelor&#x27;s degrees: Economics of Enterprise, 2014; Computer Science, 2013</li></ul></div>
+
+<div class="pair">
+<section aria-labelledby="education">
+<div class="heading"><h2 id="education">Education</h2></div>
+<h3>Sumy State University</h3>
+<ul><li>Specialist degree, Computer Science, 2014</li><li>Bachelor&#x27;s degrees: Economics of Enterprise, 2014; Computer Science, 2013</li></ul>
 </section>
-<section class="section">
-<h2>Languages</h2>
-<div><p>English: professional working proficiency, used at work with a US team</p><p>Ukrainian: native</p><p>Russian: native</p></div>
+<section aria-labelledby="languages">
+<div class="heading"><h2 id="languages">Languages</h2></div>
+<ul><li>English: professional working proficiency, used at work with a US team</li><li>Ukrainian: native</li><li>Russian: native</li></ul>
 </section>
+</div>
+
+<div class="status" id="status" hidden><div role="status"><p></p><p></p></div><a href="#experience" id="show">Show in experience</a><button type="button" id="clear">Clear</button></div>
 </main>
 </body>
 </html>
